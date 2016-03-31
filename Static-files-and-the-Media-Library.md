@@ -19,5 +19,5 @@ then the following files will exist on your generated site:
 
 # The _assets/images directory
 
-The `_assets/images` directory has a special purpose on TravelTripper.io. Any files placed there will be visible in the `Media Library` tab in the CMS. Users will also be able to add and delete images in `_assets/images` via the Media Library. Images in that directory will also be selectable by a user in the wysiwyg editor for content regions and reusable-data editors.
+The `_assets/images` directory has a special purpose on TravelTripper.io. Any files placed there will be visible in the `Media Library` tab in the CMS. Users will also be able to add and delete images in `_assets/images` via the Media Library. Images in that directory will also be selectable by a user in the wysiwyg editor for content regions and data editors.
 
