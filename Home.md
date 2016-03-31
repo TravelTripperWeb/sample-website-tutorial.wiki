@@ -3,7 +3,7 @@ This README describes how to create a Jekyll-based website integrated with [Trav
 
 A TravelTripper.io CMS website is just a [Jekyll](http://www.jekyllrb.com) site, and can therefore be developed locally with your own dev tools. By adding a handful of custom plugins, the site can be run on the TravelTripper.io platform allowing marketers and copy editors to make content changes, preview and share unpublished changes, and allow for multiple parallel branches of the site to be worked on simultaneously. These plugins also add some extra features for data-based content generation, multiple locales, and improved site generation time for sites with large image and other static asset content.
 
-## Give it a shot!
+# Give it a shot!
 
 The simplest way to see how a TravelTripper.io-enabled site works is to start with the tutorial website here https://github.com/TravelTripperWeb/sample-website-tutorial
 
@@ -25,6 +25,8 @@ Now you should be able to view the tutorial site in your browser at `localhost:4
 ## Project structure
 
 In general, any files or folders in the project will generate a file of the same name in the generated website. The main exception being files and folders that begin with an `_`. Read more about general jekyll project structure at [jekyllrb.com](http://www.jekyllrb.com). Some special `_` directories and files and special settings in the `_config.yml` file will be described in other pages of the wiki.
+
+# Wiki TOC
 
 1. Static files and image library
 2. User-Editable Content Regions
