@@ -28,7 +28,7 @@ In general, any files or folders in the project will generate a file of the same
 
 # Wiki TOC
 
-1. [It's github!](Its-github)
+1. [It's github!](It's-github!)
 2. [Static files and image library](Static-files-and-the-Media-Library)
 3. User-Editable Content Regions
 4. User-Editable [Front Matter](http://jekyllrb.com/docs/frontmatter/)  
