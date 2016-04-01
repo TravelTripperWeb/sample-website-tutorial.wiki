@@ -31,7 +31,7 @@ In general, any files or folders in the project will generate a file of the same
 1. [Github and Environments](Github-and-Environments)
 2. [Static files and image library](Static-files-and-the-Media-Library)
 3. [User-Editable Content Regions](User-Editable-Content-Regions)
-4. User-Editable [Front Matter](http://jekyllrb.com/docs/frontmatter/)  
+4. [User-Editable Front Matter](User-Editable-Front-Matter)
 5. User-Editable Data (Reusable content)
 6. Permalinks and "ids"
 7. Localization/Internationalization
