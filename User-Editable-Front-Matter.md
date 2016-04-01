@@ -1,4 +1,4 @@
-You can use standard [Front Matter](http://jekyllrb.com/docs/frontmatter/) for any of the pages in the site, but the following specific keys have special meaning and can be editable by a CMS user via the Page Settings dialog:
+You can use standard [jekyll front matter](http://jekyllrb.com/docs/frontmatter/) for any of the pages in the site, but the following specific keys have special meaning and can be editable by a CMS user via the Page Settings dialog:
 
 * `title`: Usually used for the browser/SEO title
 * `label`: Used to specify a label in the CMS page tree
