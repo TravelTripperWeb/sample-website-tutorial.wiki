@@ -28,7 +28,7 @@ In general, any files or folders in the project will generate a file of the same
 
 # Wiki TOC
 
-1. Static files and image library
+1. [Static files and image library](Static-files-and-the-Media-Library)
 2. User-Editable Content Regions
 3. User-Editable [Front Matter](http://jekyllrb.com/docs/frontmatter/)  
 4. User-Editable Data (Reusable content)
