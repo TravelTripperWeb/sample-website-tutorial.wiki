@@ -33,6 +33,6 @@ In general, any files or folders in the project will generate a file of the same
 3. [User-Editable Content Regions](User-Editable-Content-Regions)
 4. [User-Editable Front Matter](User-Editable-Front-Matter)
 5. [User-Editable Data (Reusable content)](User-Editable-Data)
-6. Permalinks and "ids"
+6. [Permalinks and "IDs"](Permalinks-and-IDs)
 7. Localization/Internationalization
 8. Custom Templates & Widgets
