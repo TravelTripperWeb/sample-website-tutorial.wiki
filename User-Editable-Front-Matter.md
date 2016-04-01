@@ -2,7 +2,7 @@ You can use standard [Front Matter](http://jekyllrb.com/docs/frontmatter/) for a
 
 * `title`: Usually used for the browser/SEO title
 * `label`: Used to specify a label in the CMS page tree
-* `layout`: Allows a user to change the layout for a page by selecting one of the files in `_layouts`
+* `layout`: Allows a user to change the layout for a page by selecting one of the files in `/_layouts/`
 * `permalink`: Allows a user to specify the friendly URL for a page
 * `meta_description`: SEO meta description
 * `meta_keywords`: SEO keywords
