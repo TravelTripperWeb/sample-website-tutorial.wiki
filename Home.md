@@ -34,5 +34,5 @@ In general, any files or folders in the project will generate a file of the same
 4. [User-Editable Front Matter](User-Editable-Front-Matter)
 5. [User-Editable Data (Reusable content)](User-Editable-Data)
 6. [Permalinks and "IDs"](Permalinks-and-IDs)
-7. [Localization/Internationalization](Localization-Internationalization)
+7. [Localization/Internationalization](Localization-and-Internationalization)
 8. Custom Templates & Widgets
