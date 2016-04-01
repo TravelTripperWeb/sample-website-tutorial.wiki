@@ -28,10 +28,11 @@ In general, any files or folders in the project will generate a file of the same
 
 # Wiki TOC
 
-1. [Static files and image library](Static-files-and-the-Media-Library)
-2. User-Editable Content Regions
-3. User-Editable [Front Matter](http://jekyllrb.com/docs/frontmatter/)  
-4. User-Editable Data (Reusable content)
-5. Permalinks and "ids"
-6. Localization/Internationalization
-7. Custom Templates & Widgets
+1. [It's github!](Its-github)
+2. [Static files and image library](Static-files-and-the-Media-Library)
+3. User-Editable Content Regions
+4. User-Editable [Front Matter](http://jekyllrb.com/docs/frontmatter/)  
+5. User-Editable Data (Reusable content)
+6. Permalinks and "ids"
+7. Localization/Internationalization
+8. Custom Templates & Widgets
