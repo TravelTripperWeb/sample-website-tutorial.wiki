@@ -1,0 +1,1 @@
+When you create a website on the TravelTripper.io CMS, it creates a repository on github with a `production` and `master` branch.
