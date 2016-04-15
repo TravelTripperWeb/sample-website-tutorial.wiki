@@ -12,6 +12,7 @@ A simple example
 
 Before we dive into the complete set of options available for defining a model, lets look at an example. A simple news article can be created with the following JSON:
 
+```
 {
   "title": {
     "required": true
@@ -25,17 +26,19 @@ Before we dive into the complete set of options available for defining a model, 
     "instructions": "Write the content of your news article."
   }
 }
+```
+
 This represents a model with 3 fields:
 
 * The `title` field, which is a string that is required in each instance (and will cause a validation error if the field is left blank)
 * The `url_friendly_name`, which is a string that will be used when automatically generating pages for each news article
 * The `content` field, which is also required, but provides the end user with instructions if they’re confused to the purpose of the field
 
-* Note: Do NOT use the value `content` for a field name. This is a reserved variable in jekyll and if used in models will end up nesting the page generation. *
+* Note: Do NOT use the value `content` for a field name (use `contents` instead). This is a reserved variable in jekyll and if used in models will end up nesting the page generation. *
 
 ## Defining a model
 
-Models are defined in JSON with the following format:
+Models definitions are and placed in the `_data/_definitions/` folder. The file name should end with `.json` and will be used in the UI and by model references to specify the model type. They are defined in JSON in the the following format:
 
 ```
 {
@@ -53,7 +56,7 @@ Models are defined in JSON with the following format:
 }
 ```
 
-(note: _ will be translated into a space when auto-generating CRUD form labels)
+(note: `_` will be translated into a space when auto-generating CRUD form labels)
 
 ## Working with field definitions
 
@@ -152,6 +155,7 @@ Lets add an author field to the news model we created above. We’ll represent a
 
 First, lets define the author model:
 
+`authors.json`
 ```
 {
   "name": {
@@ -175,6 +179,7 @@ First, lets define the author model:
 
 and now we can modify the news model to reference the author model we’ve just created:
 
+`news.json`
 ```
 {
   "title": {
@@ -190,7 +195,7 @@ and now we can modify the news model to reference the author model we’ve just 
   },
   "author": {
     "type": "model",
-    "model_name": "Author",
+    "model_name": "authors",
     "display_field": "name",
     "multiple": false,
     "default_text": "Pick an Author"
@@ -210,16 +215,29 @@ With the TravelTripper.io pugins, jekyll can auto generate a page for each insta
 
 1. Create a page template in _layouts used for page generation. The values of the attributes are accessible through liquid `page` variable: {{ page.attribute_name }} (for example: {{ page.title}} ).
 
-Create a new page and assign the template you just created to it. In the page editor, click the settings button at the bottom left hand corner of the screen. Check "Page is a Model Template" and select the correct model from the list.
+2. Set up the `page_gen` section of `_config.yml` in your jekyll project to specify a model type, template and publish location, for example:
 
-Iterating through model instances
+```
+page_gen:
+  - data: 'news'
+    template: 'news'
+    dir: 'news'
+  - data: 'authors'
+    template: 'author_bio'
+    dir: 'about/our-writers'
+```
 
-You can iterate through the list of model instances using the models tag. Attributes are exposed under the model name. For example:
+This will take each instance of the `news` model and use the `_layouts/news.html` template to render a page into `/news/` when the site is built. It will also take each instance of the `authors` model and use the `_layouts/author_bio.html` template to render a page into `/about/our-writers/`.
 
-{% models model:news %}
-    <h3>{{ news.title }}</h3>
-    <p>{{ news.author.name }}</p>
-{% endmodels %}
-In addition to model attributes and nested models, you can also access the following meta data: name, length, index, index0, rindex, rindex0, first, last
+### Iterating through model instances
 
-(tip: If you’re iterating through a list of instances which are also being auto generated as pages, you can use the link tag to return the URL for that page. For example: {% link id:id_of_the_model_page, instance:news %})
+You can iterate through the list of model instances, since they are stored as standard jekyll site data.
+
+```
+{% for news_item in site.data._models.news %}
+    <h3>{{ news_item.title }}</h3>
+    <p>{{ news_item.author.name }}</p>
+{% endfor %}
+```
+
+(tip: If you’re iterating through a list of instances which are also being auto generated as pages, you can use the permalink filter tag to return the URL for that page. For example: {% link id:id_of_the_model_page, instance:news %})
