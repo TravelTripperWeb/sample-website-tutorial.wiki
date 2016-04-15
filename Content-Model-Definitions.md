@@ -62,6 +62,7 @@ Models definitions are and placed in the `_data/_definitions/` folder. The file 
 
 Field Definitions take the following properties:
 
+```
 {
   "type": <field_type>,
   "label": <label_string>,
@@ -76,7 +77,7 @@ Field Definitions take the following properties:
   "model_name": <model_name_string>,
   "display_field": <model_field_name_string>
 }
-
+```
 ### type
 
 (default: "string")
