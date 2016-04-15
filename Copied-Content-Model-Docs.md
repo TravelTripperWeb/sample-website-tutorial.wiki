@@ -240,4 +240,4 @@ You can iterate through the list of model instances, since they are stored as st
 {% endfor %}
 ```
 
-(tip: If you’re iterating through a list of instances which are also being auto generated as pages, you can use the permalink filter tag to return the URL for that page. For example: {% link id:id_of_the_model_page, instance:news %})
+(tip: If you’re iterating through a list of instances which are also being auto generated as pages, you can use the permalink filter tag to return the URL for that page. For example: `{{ news_item.author.id | permalink: model-dir: 'about/our-writers'}}`)
