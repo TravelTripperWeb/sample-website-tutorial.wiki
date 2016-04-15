@@ -84,31 +84,20 @@ Field Definitions take the following properties:
 
 Specifies what type of data this field will contain. Type is case insensitive.
 
-Note: Any list for each item below are synonyms, e.g. "select" and "enum" are exactly the same
+Note: Any list for each item below are synonyms, e.g. "select" and "enum" are exactly the same.
 
-#### "string": [default]
-
-#### "richtext": Generates a rich text editor. Note: RTE linking requires URL strings and does not support built in link selection.
-
-#### "model": A reference to another model instance. Generates a dropdown or set of checkboxes (depending on whether "multiple" is true). Requires "model_name" to be set to a valid model and "model_display_field" to be set to a valid field name in that model. "model_display_field" will be used as the text representing the instance in the dropdown or checkbox set.
-
-#### "url_slug": Used in the url path when auto-generating pages based on models. Only one field of this type can be used per model definition. When instances are created, uniqueness will be validated. If this field is not specified, auto-generated ids will be used instead.
-
-#### "text"
-
-#### "integer": If data is not blank, will validate that the entry is an integer
-
-#### "float": If data is not blank, will validate that the entry is a number
-
-#### "date": If data is not blank, will validate that the entry is a date.
-
-#### "date_time", "datetime": If data is not blank, will validate that the entry is a date-time.
-
-#### "select", "enum": If data is not blank, will validate that the selections are included in the list of items in the "options" key If "multiple" is false it will generate a dropdown. The "blank" selection for the drop-down will be the value specified by the "default_text" key. If "multiple" is true it will generate a set of checkboxes.
-
-#### "bool", "boolean": Will generate a check box
-
-#### TBD! "complex", "nested": Will generate a group of form fields according to the "fields" option (described below). This field's instance data will be an array of hashes.
+* "string": [default]
+* "text": Plain text field rendered as textarea tag in the editor UI.
+* "richtext": Generates a rich text editor. Note: RTE linking requires URL strings and does not support built in link selection.
+* "model": A reference to another model instance. Generates a dropdown or set of checkboxes (depending on whether "multiple" is true). Requires "model_name" to be set to a valid model and "model_display_field" to be set to a valid field name in that model. "model_display_field" will be used as the text representing the instance in the dropdown or checkbox set.
+* "url_slug": Used in the url path when auto-generating pages based on models. Only one field of this type can be used per model definition. When instances are created, uniqueness will be validated. If this field is not specified, auto-generated ids will be used instead.
+* "integer": If data is not blank, will validate that the entry is an integer
+* "float": If data is not blank, will validate that the entry is a number
+* "date": If data is not blank, will validate that the entry is a date.
+* "date_time", "datetime": If data is not blank, will validate that the entry is a date-time.
+* "select", "enum": If data is not blank, will validate that the selections are included in the list of items in the "options" key If "multiple" is false it will generate a dropdown. The "blank" selection for the drop-down will be the value specified by the "default_text" key. If "multiple" is true it will generate a set of checkboxes.
+* "bool", "boolean": Will generate a check box
+* TBD! "complex", "nested": Will generate a group of form fields according to the "fields" option (described below). This field's instance data will be an array of hashes.
 
 ## label
 
