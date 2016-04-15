@@ -133,7 +133,7 @@ Specifies the text for the first (blank) item in a drop down. Used only for "sel
 
 The options for fields of type "select" or "enum", structured as an array of strings.
 
-Example: ["option1","option2","option3"]
+Example: `["option1","option2","option3"]`
 
 ## (TBD) fields
 
@@ -203,7 +203,7 @@ Model instances (unlike definitions) are designed to be easily modifiable by non
 
 With the TravelTripper.io pugins, jekyll can auto generate a page for each instance of a model. There are two steps involved in setting up auto generation:
 
-1. Create a page template in _layouts used for page generation. The values of the attributes are accessible through liquid `page` variable: {{ page.attribute_name }} (for example: {{ page.title}} ).
+1. Create a page template in _layouts used for page generation. The values of the attributes are accessible through liquid `page` variable: {{ page.attribute_name }} for example: {{ page.title}}.
 
 2. Set up the `page_gen` section of `_config.yml` in your jekyll project to specify a model type, template and publish location, for example:
 
@@ -230,4 +230,4 @@ You can iterate through the list of model instances, since they are stored as st
 {% endfor %}
 ```
 
-(tip: If you’re iterating through a list of instances which are also being auto generated as pages, you can use the permalink filter tag to return the URL for that page. For example: `{{ news_item.author.id | permalink: model-dir: 'about/our-writers'}}`)
+Tip: If you’re iterating through a list of instances which are also being auto generated as pages, you can use the permalink filter tag to return the URL for that page. For example: `{{ news_item.author.id | permalink: model-dir: 'about/our-writers'}}`
