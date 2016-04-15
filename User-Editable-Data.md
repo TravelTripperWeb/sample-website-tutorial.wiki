@@ -1,6 +1,6 @@
 Content models allow you to use structured content in multiple places throughout your site (e.g. blog posts or events that will have individual pages as well as show up in various types of lists on many pages).
 
-To start, you'll want to create your model definition in `_data/_defintions`. A content definition is a JSON file that lists field names and properties that specify how a user will interact with that data. See [Model Definition Docs](Copied-Content-Model-Docs) for a full list of all of the options.
+To start, you'll want to create your model definition in `_data/_defintions`. A content definition is a JSON file that lists field names and properties that specify how a user will interact with that data. See [Model Definition Docs](Content-Model-Definitions) for a full list of all of the options.
 
 CMS users will see a "Models" tab that allows them to create, update and delete content instances. These instances are each stored as JSON files in `/_data/_models/<model-type-name>/`. Unlike region content, data models have one instance that's shared across all locales. Each field in the instance can be localized if specified as a localizable field in the model definition. These JSON files have a basic structure of `"model_field": "value"`, where "value" can be a string, an Array (when multiple is true) or Hash (for complex values like images that have a URL and alt text). 
 
