@@ -97,7 +97,14 @@ When localizable fields are saved in JSON data, the field names will be appended
 }
 ```
 
-However - note that you will still reference this in templates as the `name` field
+However - note that you will still reference this in templates as the `name` field. For example:
+
+```
+{% for event in site.data._models.events %}
+  {{ event.name }}
+{% endfor %}
+```
+When the site is generated in each language, the corresponding value within `name_localized` will be used in the `name` field. 
 
 
 
