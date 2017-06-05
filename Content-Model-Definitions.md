@@ -75,7 +75,8 @@ Field Definitions take the following properties:
   "options": <options_array>,
   "fields": <model_definition>,
   "model_name": <model_name_string>,
-  "display_field": <model_field_name_string>
+  "display_field": <model_field_name_string>,
+  "localizable": <false | true>
 }
 ```
 ### type
@@ -122,7 +123,6 @@ This tooltip is displayed by the field label in the model instance management sc
 ## multiple
 
 (default: false) When true and the field type is "select", or "enum" this indicates that multiple selections are allowed and a set of checkboxes will be generated.
-
 (TBD) When true and field type is "complex", it will generate a form for an instance that allows for adding and removing instances of this field. The data submitted in this field for an instance will be an array of hashes. 
 
 ## default_text
@@ -134,6 +134,10 @@ Specifies the text for the first (blank) item in a drop down. Used only for "sel
 The options for fields of type "select" or "enum", structured as an array of strings.
 
 Example: `["option1","option2","option3"]`
+
+## localizable
+
+Whether or not this field has separate values for each locale. See (Localizing Content Models)[https://github.com/TravelTripperWeb/sample-website-tutorial/wiki/Localization-And-Internationalization#localizing-content-models] for more details.
 
 ## (TBD) fields
 
