@@ -80,6 +80,26 @@ For example: `page.title` is used in the `default.html` layout file. It can be l
 ```
 The reference to title's value will use current language, so EN and ES pages will have translated titles accordingly.
 
+## Localizing Content Models
+
+For Content Models, you can specify which fields will be localized (e.g. the name or description of an event) and which will remain "global" for all locales (e.g. the date or entry price of an event). To make a content model field localizable, just add `"localizable": true` to the field definition. 
+
+When a content model has localizable fields, the editing interface will be split into two sections. The global fields will be at the top, and the localizable fields will go below it under a language-picker dropdown. 
+
+When localizable fields are saved in JSON data, the field names will be appended with _localized just like with localizable front matter. And instead of a single string value, the field value will be a hash of key-value pairs (with each key being a locale). For example:
+
+```
+{
+  "name_localized": {
+      "en": "Name",
+      "es": "Nombre"
+   }
+}
+```
+
+However - note that you will still reference this in templates as the `name` field
+
+
 
 ## References to a page's translations
 To obtain a localized URL to the current page, there is a simple synatax:
