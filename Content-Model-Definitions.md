@@ -137,7 +137,7 @@ Example: `["option1","option2","option3"]`
 
 ## localizable
 
-Whether or not this field has separate values for each locale. See (Localizing Content Models)[https://github.com/TravelTripperWeb/sample-website-tutorial/wiki/Localization-And-Internationalization#localizing-content-models] for more details.
+Whether or not this field has separate values for each locale. See [Localizing Content Models](https://github.com/TravelTripperWeb/sample-website-tutorial/wiki/Localization-And-Internationalization#localizing-content-models) for more details.
 
 ## (TBD) fields
 
