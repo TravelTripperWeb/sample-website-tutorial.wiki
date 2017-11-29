@@ -10,7 +10,7 @@ Users can create standard photo galleries within the media library. You can acce
 {% endfor %}
 ```
 
-### TBD / Untested 
+### TBD / Untested:
 
 You can also let users specify gallery meta data to control where they show up. For example
 
