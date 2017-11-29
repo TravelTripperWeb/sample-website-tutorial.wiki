@@ -98,7 +98,7 @@ Note: Any list for each item below are synonyms, e.g. "select" and "enum" are ex
 * "date_time", "datetime": If data is not blank, will validate that the entry is a date-time.
 * "select", "enum": If data is not blank, will validate that the selections are included in the list of items in the "options" key If "multiple" is false it will generate a dropdown. The "blank" selection for the drop-down will be the value specified by the "default_text" key. If "multiple" is true it will generate a set of checkboxes.
 * "bool", "boolean": Will generate a check box
-* TBD! "complex", "nested": Will generate a group of form fields according to the "fields" option (described below). This field's instance data will be an array of hashes.
+* "nested", "complex": Will generate a group of form fields according to the "fields" option (described below). This field's instance data will be a hash, or, more commonly, an array of hashes (when multiple is set to true).
 
 ## label
 
@@ -131,17 +131,19 @@ Specifies the text for the first (blank) item in a drop down. Used only for "sel
 
 ## options
 
-The options for fields of type "select" or "enum", structured as an array of strings.
+The options for fields of type "select" or "enum", structured as an array of strings or a hash of locale-array pairs
 
 Example: `["option1","option2","option3"]`
+or
+`{ "en": ["option1","option2","option3"], "es": ["es-option1","es-option2","es-option3"]}`
 
 ## localizable
 
 Whether or not this field has separate values for each locale. See [Localizing Content Models](https://github.com/TravelTripperWeb/sample-website-tutorial/wiki/Localization-And-Internationalization#localizing-content-models) for more details.
 
-## (TBD) fields
+## fields
 
-The field definitions used by "complex" and "nested" types. Structured identically to a model definition. Note: multi-word fields should not include spaces. For example, use: "my_field_name" rather than "my field name".
+The field definitions used by "complex" and "nested" types. Structured identically to a model definition. Note: multi-word fields should not include spaces. For example, use: "my_field_name" rather than "my field name". See the authors example below.
 
 A more complex example
 
@@ -167,7 +169,19 @@ First, lets define the author model:
     "type": "image",
     "required": true,
     "instructions": "Select an photo for the author"
-  }
+  },
+  "awards": {
+     "type": "nested",
+     "multiple": true,
+     "fields": {
+        "name": {
+           "required": true,
+        },
+        "date": {
+           "type": "date"
+        }
+      }
+   }
 }
 ```
 
