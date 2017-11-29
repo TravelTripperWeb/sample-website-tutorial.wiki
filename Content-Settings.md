@@ -1,6 +1,6 @@
 Content settings are basically models with a single instance. They're useful for static content that doesn't get translated (e.g. phone numbers and email addresses) or for things like third-party IDs.
 
-Content settings files are stored in _data/ in the jekyll project and may either be .yml or .json files. The files will be user-editable via the CMS. To provide an explicit interface for the data, use a key named __EDITABLE_FIELDS__ and provide a standard model definition (see [Content Model Definitions](https://github.com/TravelTripperWeb/sample-website-tutorial/wiki/Content-Model-Definitions) )
+Content settings files are stored in _data/ in the jekyll project and may either be .yml or .json files. The files will be user-editable via the CMS. To provide an explicit interface for the data, use a key named "__EDITABLE_FIELDS__" and provide a standard model definition (see [Content Model Definitions](https://github.com/TravelTripperWeb/sample-website-tutorial/wiki/Content-Model-Definitions) )
 
 For example, a settings file named analytics.yml might look like:
 ```
