@@ -24,4 +24,4 @@ __EDITABLE_FIELDS__:
     label: Provider XYZ ID
 ```
 
-You may also store key-value pairs that are not user-editable if you provided an __EDITABLE_FIELDS__ definition but don't specify the addition key names. In the example above the field 'uneditable_value' won't be editable by the user in the CMS because it is not specified by the definition in __EDITABLE_FIELDS__. This field will only be editable via github or in local dev.
+You may also store key-value pairs that are not user-editable if you provided an \_\_EDITABLE_FIELDS\_\_ definition but don't specify the addition key names. In the example above the field 'uneditable_value' won't be editable by the user in the CMS because it is not specified by the definition in \_\_EDITABLE_FIELDS\_\_. This field will only be editable via github or in local dev.
